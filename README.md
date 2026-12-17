@@ -1,6 +1,6 @@
 # Caldera
 
-🌋 Fresh AI slop, straight from the volcano. GG for SE.
+🌋 **Fresh AI slop, straight from the volcano. GG for SE.**
 
 A native Rust file explorer for 64-bit Windows 10 and 11. Caldera uses eframe and egui with OpenGL, plus the windows crate for Shell, clipboard, registry and icon APIs. All application and build code is Rust. The build creates the flame icon and embeds it in the executable.
 
